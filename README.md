@@ -20,4 +20,4 @@ CSS
 
 ### Author
 
-Skyla — Application Development and Delivery student at RRC Polytech.
+Skyla — Application Development and Delivery student at RRC Polytechnic.
